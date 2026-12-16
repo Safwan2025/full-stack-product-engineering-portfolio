@@ -8,6 +8,13 @@ I build and lead software systems across frontend, backend, cloud and data. My f
 
 [View the portfolio site](https://safwan2025.github.io/full-stack-product-engineering-portfolio/) · [LinkedIn](https://www.linkedin.com/in/safwan-kherallah-24031987) · [GitHub](https://github.com/Safwan2025)
 
+
+## Applied AI & Arabic Speech Studio
+
+[Open the live speech studio](https://safwan2025.github.io/full-stack-product-engineering-portfolio/ai/) · [Step-by-step engineering walkthrough](./ai/README.md) · [Evaluation engine and tests](./ai)
+
+Real-time browser speech recognition, a separate local Whisper ONNX inference path, live waveform and spectrum, and visual transcript alignment. Illustrative text examples are explicitly distinguished from real recognition results.
+
 ## Engineering leadership
 
 My experience combines hands-on engineering with technical leadership across software delivery, architecture, integrations, cloud and data systems.
