@@ -1,5 +1,10 @@
 # Arabic Speech Studio | Applied AI & Research Engineering
 
+## Portfolio navigation
+
+[Interactive CV](https://safwan2025.github.io/full-stack-product-engineering-portfolio/ai/cv/) · [Applied AI & Arabic Speech Studio](https://safwan2025.github.io/full-stack-product-engineering-portfolio/ai/) · [Full-stack Engineering](https://safwan2025.github.io/full-stack-product-engineering-portfolio/) · [Developer Advocate Portfolio](https://safwan2025.github.io/developer-advocate-portfolio/)
+
+
 **Safwan Kher Allah — Software Engineering Portfolio**
 
 [Open the live studio](https://safwan2025.github.io/full-stack-product-engineering-portfolio/ai/) · [GitHub profile](https://github.com/Safwan2025) · [LinkedIn](https://www.linkedin.com/in/safwan-kherallah-24031987)
