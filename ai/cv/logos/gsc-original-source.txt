@@ -1,0 +1,1 @@
+Original GSC emblem extracted from published company material by fetch_gsc_logo.py.
