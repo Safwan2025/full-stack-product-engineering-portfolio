@@ -1,0 +1,18 @@
+'use strict';
+const test=require('node:test');
+const assert=require('node:assert/strict');
+const {evaluate,align,normalize}=require('./evaluation.js');
+test('identical transcripts',()=>assert.equal(evaluate('مرحبا بكم','مرحبا بكم').word.rate,0));
+test('substitution',()=>assert.equal(evaluate('مرحبا بكم','اهلا بكم').word.counts.substitution,1));
+test('insertion',()=>assert.equal(evaluate('مرحبا','مرحبا بكم').word.counts.insertion,1));
+test('deletion',()=>assert.equal(evaluate('مرحبا بكم','مرحبا').word.counts.deletion,1));
+test('empty reference',()=>assert.equal(evaluate('','مرحبا').word.rate,null));
+test('empty hypothesis',()=>assert.equal(evaluate('مرحبا','').word.rate,1));
+test('Arabic normalization',()=>assert.equal(evaluate('أَهْلًا','اهلا',{arabic:true}).word.rate,0));
+test('punctuation option',()=>assert.equal(evaluate('مرحبا، بكم!','مرحبا بكم',{punctuation:true}).word.rate,0));
+test('WER can exceed 100%',()=>assert.equal(evaluate('ا','ب ج د').word.rate,3));
+test('CER ignores whitespace',()=>assert.equal(evaluate('ا ب','اب').character.rate,0));
+test('operation accounting',()=>{let v=evaluate('ا ب ج','ا د هـ و').word;assert.equal(v.edits,v.counts.substitution+v.counts.insertion+v.counts.deletion)});
+test('Unicode code points',()=>assert.equal(evaluate('😀','😃').character.referenceUnits,1));
+test('alignment preserves both sequences',()=>{let a=['a','b','c'],b=['x','a','c','d'],r=align(a,b);assert.deepEqual(r.operations.map(o=>o.reference).filter(x=>x!==null),a);assert.deepEqual(r.operations.map(o=>o.hypothesis).filter(x=>x!==null),b)});
+test('normalization preserves ta marbuta distinction',()=>assert.equal(normalize('العربيه',{arabic:true}),'العربيه'));
