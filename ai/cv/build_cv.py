@@ -33,7 +33,7 @@ def header(c,kicker,subtitle=None):
 def section(c,n,label,y):
  text(c,n,L,y,9,'B',T);text(c,label,L+25,y,11,'K',N);line(c,L,y-8,R);return y-20
 
-def foot(c,n,desc='QCRI APPLICATION'):
+def foot(c,n,desc='CURRICULUM VITAE'):
  line(c,L,36,R);text(c,'SAFWAN KHER ALLAH  /  '+desc,L,22,7,'B',S);right(c,n,R,22,7,'B',S)
 def qr(c,url,x,y,size):
  im=qrcode.make(url); b=io.BytesIO();im.save(b,format='PNG');b.seek(0);c.drawImage(ImageReader(b),x,y,size,size);c.linkURL(url,(x,y,x+size,y+size),relative=0)
@@ -44,26 +44,24 @@ def role(c,title,org,date,desc,y,slug):
  text(c,title,x,y,10.1,'B',N);right(c,date,R,y,7.8,'B',S);text(c,org,x,y-13,8.5,'B',T)
  bottom=p(c,desc,x,y-17,R-x,8.85,11.1);return min(bottom,y-29)-18
 
-c=canvas.Canvas(str(D/'Safwan_Kher_Allah_QCRI_CV_2026.pdf'),pagesize=A4);c.setTitle('Safwan Kher Allah | QCRI Software Engineering CV');c.setAuthor('Safwan Kher Allah')
-header(c,'ENGINEERING TRACK  /  QATAR COMPUTING RESEARCH INSTITUTE')
+c=canvas.Canvas(str(D/'Safwan_Kher_Allah_CV.pdf'),pagesize=A4);c.setTitle('Safwan Kher Allah | Curriculum Vitae');c.setAuthor('Safwan Kher Allah')
+header(c,'CURRICULUM VITAE')
 text(c,'Safwan Kher Allah',L,H-76,32,'K',N)
-text(c,'Software Engineer | Applied AI & Research Engineering',L,H-100,13,'B',N)
-text(c,'Arabic Language Technology  /  Cloud & Data  /  Software Systems',L,H-118,9.5,'L',S)
-text(c,'Dortmund, Germany  •  German citizen  •  Open to relocation to Doha',L,H-135,9,'L',S)
+text(c,'Software Engineer | Applied AI, Full-Stack, Cloud & Data',L,H-100,13,'B',N)
+text(c,'Applied AI  /  Full-Stack Software  /  Cloud & Data Engineering',L,H-118,9.5,'L',S)
+text(c,'Dortmund, Germany  •  German citizen  •  Open to international relocation',L,H-135,9,'L',S)
 rect(c,L,H-194,WIDTH,44,P,7)
 link(c,'Email','mailto:kherallah.safwan@gmail.com',L+10,H-166);text(c,'kherallah.safwan@gmail.com',L+10,H-182,9,'L',I)
 text(c,'+49 173 3791239',L+205,H-166,9,'B',I);link(c,'LinkedIn',LI,L+205,H-182);link(c,'GitHub',GH,L+260,H-182)
 link(c,'Interactive CV',CV,L+365,H-166);link(c,'Live AI portfolio',AI,L+365,H-182)
 y=section(c,'01','PROFESSIONAL PROFILE',H-213)
-y=p(c,'Software engineer with enterprise delivery experience in the Gulf and technical education and program ownership in Germany. Combines software architecture, application development, cloud and data engineering with applied Arabic speech recognition, transcript evaluation and reliable AI integration. Native Arabic and advanced professional English.',L,y,size=9.8,leading=12.4)-9
-# spotlight
-rect(c,L,y-63,WIDTH,63,N,9);text(c,'FEATURED TECHNICAL EVIDENCE',L+13,y-15,7.6,'B','#70E1CE');text(c,'Arabic Speech Studio',L+13,y-31,13,'K',WHITE);p(c,'Live browser ASR, local Whisper ONNX, waveform / FFT and WER / CER evaluation.',L+13,y-37,WIDTH-92,9.1,11,WHITE);qr(c,AI,R-61,y-57,51);y-=87
+y=p(c,'Software engineer with enterprise delivery experience in the Gulf and cloud, full-stack and data engineering program ownership in Germany. Builds applied AI applications with LLM integration, retrieval, evaluation and governance, alongside React/TypeScript, Python/FastAPI, AWS, Databricks and Kubernetes delivery.',L,y,size=9.8,leading=12.4)-22
 y=section(c,'02','PROFESSIONAL EXPERIENCE',y)
-y=role(c,'Cloud Data Engineering Expert','StartSteps | Berlin / Remote, Germany','Nov 2024 – Aug 2026','Delivered Full-Stack TypeScript and Java Backend programs associated with Axel Springer and Zalando. Owned the AWS and Databricks Cloud & Data Engineering program, designing practical labs and mentoring learners. Contributed to student-facing AI agents for coding exercise guidance, debugging support and technical explanations.',y,'startsteps')
-y=role(c,'Cloud, Full-Stack & Data Engineering Lead','DCI Digital Career Institute gGmbH | Germany','Apr 2019 – Oct 2024','Delivered hands-on software, cloud and data engineering training across Python, TypeScript, React, Node.js, AWS and SQL. Worked on AI assistants supporting course delivery, access to learning materials and learner questions. Mentored learners on software architecture, code quality and troubleshooting.',y,'dci')
-y=role(c,'Systems Analyst Engineer – APIs & Integrations','LARSA IT LLC | Dubai, UAE','Jan 2018 – May 2019','Translated client requirements into system and integration designs, API specifications and technical work packages. Designed and documented integrations between business applications, backend services and relational databases. Contributed to implementation, testing and QA through to release, and supported production troubleshooting as the technical bridge between clients and engineers.',y,'larsa')
-y=role(c,'Medical Software Product Specialist','Gulf Scientific Corporation | Dubai, UAE','Jun 2013 – Jan 2018','Responsible exclusively for STARLIMS (Laboratory Information Management System): requirements, configuration, integration and user acceptance testing. Supported Java, JavaScript and Oracle-based implementation, deployment and production troubleshooting.',y,'gsc')
-y=role(c,'Agile Software Developer','HADID International Services | Damascus, Syria','Apr 2010 – May 2013','Developed application functionality for an aviation-services company in an agile software development team. Contributed to software testing, iterative releases and collaborative engineering workflows.',y,'hadid')
+y=role(c,'Cloud Data Engineering Expert','StartSteps | Berlin / Remote, Germany','Nov 2024 – Aug 2026','•&nbsp;Owned the AWS and Databricks Cloud &amp; Data Engineering program (AWS re/Start and Databricks Data Engineering cohorts), designing hands-on labs across AWS, Python, SQL, Spark/PySpark and Databricks.<br/>•&nbsp;Delivered Full-Stack TypeScript and Java Backend programs associated with Axel Springer and Zalando.<br/>•&nbsp;Reviewed code, coached debugging and architecture decisions, and guided project work from implementation to presentation.<br/>•&nbsp;Contributed to student-facing AI assistants for coding-exercise guidance, debugging support and technical explanations.',y,'startsteps')
+y=role(c,'Cloud, Full-Stack & Data Engineering Lead','DCI Digital Career Institute | Hamburg / Remote, Germany','Apr 2019 – Oct 2024','•&nbsp;Led project-based technical training across Java backend, full-stack web development (Python, TypeScript, React, Node.js), AWS cloud, SQL and data engineering.<br/>•&nbsp;Mentored the implementation of APIs, databases, frontend applications, Linux/Git workflows, architecture and debugging.<br/>•&nbsp;Guided technical projects from requirements and system design through implementation and presentation.<br/>•&nbsp;Contributed to AI assistants supporting course delivery, access to learning materials and learner questions.',y,'dci')
+y=role(c,'Systems Analyst Engineer – APIs & Integrations','LARSA IT LLC | Dubai, UAE','Jan 2018 – May 2019','•&nbsp;Translated client requirements into system and integration designs, API specifications and technical work packages for the development team.<br/>•&nbsp;Designed and documented integrations between business applications, backend services and relational databases.<br/>•&nbsp;Supported software design, implementation and quality assurance across Linux and Android environments through to release.<br/>•&nbsp;Acted as the technical bridge between clients and engineers: clarified scope, diagnosed integration issues and supported production troubleshooting.',y,'larsa')
+y=role(c,'Medical Software Product Specialist','Gulf Scientific Corporation | Dubai, UAE','Jun 2013 – Jan 2018','•&nbsp;Specialized in STARLIMS (Laboratory Information Management System): requirements, configuration and integration in client laboratory environments.<br/>•&nbsp;Supported Java, JavaScript and Oracle-based implementation, deployment and production troubleshooting.<br/>•&nbsp;Ran user acceptance testing and coordinated issue resolution between customers, product teams and technical specialists.',y,'gsc')
+y=role(c,'Agile Software Developer','Hadid International Services | Damascus, Syria','Apr 2010 – May 2013','•&nbsp;Developed and maintained database-backed application features for an aviation-services company in an agile team.<br/>•&nbsp;Contributed to requirements analysis, implementation, testing and debugging.<br/>•&nbsp;Delivered iterative releases across the full development lifecycle.',y,'hadid')
 print('p1 bottom',y);foot(c,'01 / 02');c.showPage()
 header(c,'SAFWAN KHER ALLAH  /  TECHNICAL EVIDENCE','Applied AI & engineering portfolio')
 link(c,'Interactive CV',CV,L,H-84);link(c,'Live speech studio',AI,L+105,H-84);link(c,'Source & technical README',SRC,L+226,H-84)

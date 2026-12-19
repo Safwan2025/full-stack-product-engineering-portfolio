@@ -34,7 +34,7 @@ jobs:
             printf '%s\n' 'Original GSC emblem extracted from published company material by fetch_gsc_logo.py.' > ai/cv/logos/gsc-original-source.txt
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add ai/cv/logos/gsc.png ai/cv/logos/gsc-original-source.txt ai/cv/Safwan_Kher_Allah_QCRI_CV_2026.pdf
+            git add ai/cv/logos/gsc.png ai/cv/logos/gsc-original-source.txt ai/cv/Safwan_Kher_Allah_CV.pdf
             git commit -m "Publish generated CV and original GSC emblem"
             git push origin HEAD:main
           fi
