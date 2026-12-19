@@ -20,19 +20,14 @@ I build and lead software systems across frontend, backend, cloud and data. My f
 
 Real-time browser speech recognition, a separate local Whisper ONNX inference path, live waveform and spectrum, and visual transcript alignment. Illustrative text examples are explicitly distinguished from real recognition results.
 
-## Engineering leadership
+## Enterprise engineering experience
 
-My experience combines hands-on engineering with technical leadership across software delivery, architecture, integrations, cloud and data systems.
+**LARSA IT LLC — Systems Analyst Engineer – APIs & Integrations, Dubai (Jan 2018 – May 2019)**
 
-**LARSA IT LLC - Engineering Lead & Solutions Architect, Dubai**
-
-- Led end-to-end engineering delivery across business applications, backend services, APIs, integrations, databases and production systems.
-- Provided technical direction and architecture guidance across software initiatives.
-- Coordinated engineering priorities, technical decisions, delivery timelines and issue resolution.
-- Worked with business stakeholders to convert product and operational priorities into executable engineering plans.
-- Strengthened engineering practices around code quality, testing, troubleshooting, release readiness and reliability.
-- Mentored technical contributors, reviewed solution approaches and helped unblock complex engineering and integration challenges.
-- Owned delivery from requirements and architecture through implementation, testing, deployment and production support.
+- Translated client requirements into system and integration designs, API specifications and technical work packages for the development team.
+- Designed and documented integrations between business applications, backend services and relational databases.
+- Contributed to implementation, testing and quality assurance of client software solutions through to release.
+- Acted as the technical bridge between clients and engineers: clarified scope, resolved integration issues and supported production troubleshooting.
 
 ## Selected work
 
