@@ -11,7 +11,7 @@
 
 I build and lead software systems across frontend, backend, cloud and data. My focus is end-to-end engineering ownership: understanding the business problem, shaping architecture, setting clear technical direction, coordinating delivery, reviewing quality and staying close enough to the code to make sound engineering decisions.
 
-[View the portfolio site](https://safwan2025.github.io/full-stack-product-engineering-portfolio/) · [LinkedIn](https://www.linkedin.com/in/safwan-kherallah-24031987) · [GitHub](https://github.com/Safwan2025)
+[View the portfolio site](https://safwan2025.github.io/full-stack-product-engineering-portfolio/) · [LinkedIn](https://www.linkedin.com/in/safwan-kherallah) · [GitHub](https://github.com/Safwan2025)
 
 
 ## Applied AI & Arabic Speech Studio
@@ -63,7 +63,7 @@ These repositories use synthetic data and are designed as transparent engineerin
 
 ## Contact
 
-Based in Germany. Reach me through [LinkedIn](https://www.linkedin.com/in/safwan-kherallah-24031987) or [GitHub](https://github.com/Safwan2025).
+Based in Germany. Reach me through [LinkedIn](https://www.linkedin.com/in/safwan-kherallah) or [GitHub](https://github.com/Safwan2025).
 
 ## License
 

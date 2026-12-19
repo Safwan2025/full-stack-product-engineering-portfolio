@@ -7,7 +7,7 @@
 
 **Safwan Kher Allah — Software Engineering Portfolio**
 
-[Open the live studio](https://safwan2025.github.io/full-stack-product-engineering-portfolio/ai/) · [GitHub profile](https://github.com/Safwan2025) · [LinkedIn](https://www.linkedin.com/in/safwan-kherallah-24031987)
+[Open the live studio](https://safwan2025.github.io/full-stack-product-engineering-portfolio/ai/) · [GitHub profile](https://github.com/Safwan2025) · [LinkedIn](https://www.linkedin.com/in/safwan-kherallah)
 
 A browser-based, Arabic-first engineering demonstrator for live speech recognition, local pretrained model inference and reproducible transcript evaluation. Built for a technical reviewer who wants to inspect the code, not just watch a demo.
 
