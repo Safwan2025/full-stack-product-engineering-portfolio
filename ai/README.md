@@ -4,6 +4,16 @@
 
 [Interactive CV](https://safwan2025.github.io/full-stack-product-engineering-portfolio/ai/cv/) · [Applied AI & Arabic Speech Studio](https://safwan2025.github.io/full-stack-product-engineering-portfolio/ai/) · [Full-stack Engineering](https://safwan2025.github.io/full-stack-product-engineering-portfolio/) · [Developer Advocate Portfolio](https://safwan2025.github.io/developer-advocate-portfolio/)
 
+## MASAR Tutor · Applied AI for education
+
+I built a bilingual learning platform that links Arabic and English answers to the exact lesson section. Learners get progressively stronger hints. Instructors review generated quizzes before publication.
+
+Hybrid retrieval combines BM25 and pgvector. On a 386-case regression suite, retrieval recall@5 reached 98.3% on 300 course questions. Citation validity was 96.3% across 297 answers.
+
+**FastAPI · Next.js · TypeScript · PostgreSQL · Docker**
+
+[Live demo](https://tutor.masar-next.de) · [Help Center](https://tutor.masar-next.de/help) · [Evaluation results](https://masar-tutor-api.vercel.app/public/evaluation)
+
 
 **Safwan Kher Allah — Software Engineering Portfolio**
 

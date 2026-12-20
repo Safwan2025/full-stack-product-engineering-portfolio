@@ -67,14 +67,20 @@ link(c,'Interactive CV',CV,L,H-84);link(c,'Live speech studio',AI,L+105,H-84);li
 y=section(c,'02','PROFESSIONAL EXPERIENCE (CONTINUED)',H-111)
 y=role(c,'Agile Software Developer','Hadid International Services | Damascus, Syria','Apr 2010 – May 2013','•&nbsp;Developed and maintained database-backed application features for an aviation-services company in an agile team.<br/>•&nbsp;Contributed to requirements analysis, implementation, testing and debugging.<br/>•&nbsp;Delivered iterative releases across the full development lifecycle.',y,'hadid')
 y=section(c,'03','SELECTED PROJECTS',y-6)
-rect(c,L,y-112,WIDTH,112,P,9);text(c,'01  /  ARABIC SPEECH STUDIO',L+12,y-17,11,'K',N);text(c,'Interactive prototype  •  Pretrained recognition engines',L+12,y-32,8.6,'B',T)
-p(c,'Live browser speech recognition with real microphone waveform and frequency spectrum. Separate local Whisper Tiny ONNX/WASM path with audio preview, inference timing and RTF. Visual word alignment, Arabic normalization, WER/CER and JSON export. 14 evaluation unit tests passed; not an ASR accuracy benchmark.',L+12,y-39,WIDTH-24,9.5,12.7)
-link(c,'Live demo',AI,L+12,y-99);link(c,'Code & walkthrough',SRC,L+91,y-99);y-=132
-projects=[('Al-Ruqi | Arabic speech technology','Arabic-first digital learning platform; ongoing work on recitation recognition using Zipformer, ONNX and quantization. Private source; public product only.','Public product','https://alruqi-quran.org/'),('AI Product Insights','FastAPI reference service separating deterministic metrics from schema-validated AI narratives, mock mode and fallback logic. Synthetic data.','Repository','https://github.com/Safwan2025/ai-product-insights'),('Arabic Resource Explorer & QUL Data Starter','Accessible resource discovery, TypeScript metadata validation, provenance and stable indexing.','Developer portfolio','https://safwan2025.github.io/developer-advocate-portfolio/'),('MASAR NEXT | AI-enabled learning initiative','Next.js / TypeScript learning-platform initiative integrating AI-assisted readiness and learning experiences; private source.',None,None),('Full-stack & data engineering reference projects','SaaS platform, embeddable SDK, event attribution engine and modern product engineering starter; public synthetic-data case studies.','Full-stack portfolio','https://safwan2025.github.io/full-stack-product-engineering-portfolio/')]
+TUTOR='https://tutor.masar-next.de'
+rect(c,L,y-112,WIDTH,112,P,9)
+text(c,'01  /  MASAR TUTOR',L+12,y-17,11,'K',N)
+text(c,'Applied AI  •  Python / FastAPI  •  Next.js / TypeScript  •  PostgreSQL / pgvector',L+12,y-32,8.6,'B',T)
+p(c,'Built an Arabic and English tutor with section-level citations, progressive hints and instructor review. Combined BM25 and vector search in an offline-capable system. In a 386-case regression suite, recall@5 reached 98.3% on 300 course questions and citation validity reached 96.3% on 297 answers.',L+12,y-39,WIDTH-102,9.5,12.7)
+qr(c,TUTOR,R-86,y-92,72)
+link(c,'tutor.masar-next.de',TUTOR,L+12,y-99)
+link(c,'Evaluation results','https://masar-tutor-api.vercel.app/public/evaluation',L+125,y-99)
+y-=132
+projects=[('Arabic Speech Studio','Browser-based speech recognition with local Whisper Tiny inference, Arabic normalization and word error rate evaluation.','Live demo',AI),('Al-Ruqi | Arabic speech technology','Arabic-first digital learning platform; ongoing work on recitation recognition using Zipformer, ONNX and quantization. Private source; public product only.','Public product','https://alruqi-quran.org/'),('AI Product Insights','FastAPI reference service separating deterministic metrics from schema-validated AI narratives, mock mode and fallback logic. Synthetic data.','Repository','https://github.com/Safwan2025/ai-product-insights'),('Arabic Resource Explorer & QUL Data Starter','Accessible resource discovery, TypeScript metadata validation, provenance and stable indexing.','Developer portfolio','https://safwan2025.github.io/developer-advocate-portfolio/'),('MASAR NEXT | AI-enabled learning initiative','Next.js / TypeScript learning-platform initiative integrating AI-assisted readiness and learning experiences; private source.',None,None),('Full-stack & data engineering reference projects','SaaS platform, embeddable SDK, event attribution engine and modern product engineering starter; public synthetic-data case studies.','Full-stack portfolio','https://safwan2025.github.io/full-stack-product-engineering-portfolio/')]
 for title,desc,label,url in projects:
  text(c,title,L,y,10.6,'B',N);y=p(c,desc,L,y-5,size=9.4,leading=12.3)
  if label:link(c,label,url,L,y-11,8.6);y-=14
- y-=13
+ y-=10
 
 y=section(c,'04','TECHNICAL TOOLKIT & CREDENTIALS',y)
 col=(WIDTH-20)/2
