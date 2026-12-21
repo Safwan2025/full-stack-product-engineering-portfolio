@@ -85,5 +85,5 @@ for title,desc,label,url in projects:
 y=section(c,'04','TECHNICAL TOOLKIT & CREDENTIALS',y)
 col=(WIDTH-20)/2
 p(c,'<b>Software:</b> Python, Java, C++, TypeScript, React, Node.js, FastAPI, REST APIs<br/><b>AI / data:</b> AI agents, ASR integration, ONNX, quantization, SQL, Spark / PySpark, Databricks<br/><b>Cloud / delivery:</b> AWS, Docker, GitHub Actions, testing, PostgreSQL, MongoDB',L,y,col,9.1,12.5)
-y2=p(c,'<b>BSc Information Technology Engineering</b><br/>Software Engineering & Information Systems, Damascus University (2015)<br/><b>AWS Certified Solutions Architect – Associate</b> (2025–2028)<br/><b>AWS re/Start Accredited Instructor</b> (2022)<br/><b>Languages:</b> Arabic native; English advanced; German B1',L+col+20,y,col,9.1,12.5)
+y2=p(c,'<b>BSc Information Technology Engineering</b><br/>Software Engineering & Information Systems, Damascus University (2015)<br/><b>AWS Certified Solutions Architect – Associate</b> (2025–2028)<br/><b>AWS re/Start Accredited Instructor</b> (2022)<br/><b>Languages:</b> Arabic native; English advanced; German',L+col+20,y,col,9.1,12.5)
 print('p2 bottom',y2);foot(c,'02 / 02');c.save()
